@@ -1,0 +1,52 @@
+# 🎓 Prof. Jonatas Ferreira
+**Data:** 03.03.2026
+**Contato:** jonatasferreira@claretiano.edu.br
+**Centro Universitário Claretiano**
+**Curso:** Análise e Desenvolvimento de Sistemas | **Disciplina:** Banco de Dados
+
+---
+
+## 🚀 Oportunidade: Certificações Oficiais Gratuitas da Oracle
+
+Olá, turma! 👋
+
+Espero que todos estejam bem. 🌟
+
+Enquanto avançamos em nossas aulas e práticas de gerenciamento de bancos de dados neste semestre, 
+quero compartilhar uma excelente oportunidade para vocês expandirem seus conhecimentos e **destacarem seus currículos** 
+no mercado de trabalho. 📈
+
+A **Oracle** está disponibilizando **acesso gratuito** a trilhas de aprendizado e aos seus respectivos exames de 
+certificação oficiais. Recomendo fortemente que explorem os seguintes caminhos:
+
+### 🛠️ Trilhas de Aprendizado Disponíveis
+
+* **Oracle Data Platform Foundations Associate**
+  ✨ Aborda os fundamentos de como os dados são gerenciados, armazenados, integrados e analisados 
+dentro de uma plataforma moderna de dados.
+  🔗 Link de acesso: 
+(https://mylearn.oracle.com/ou/learning-path/become-an-oracle-data-platform-foundations-associate-oci-exam-subscription/111227)
+
+* **Oracle Cloud Infrastructure (OCI) Foundations Associate**
+  ☁️ Uma base essencial para entender a computação em nuvem da Oracle 
+(redes, armazenamento e computação).
+  🔗 Link de acesso: 
+(https://mylearn.oracle.com/ou/learning-path/become-an-oci-foundations-associate-oci-exam-subscription/108805)
+
+* **OCI AI Foundations Associate**
+  🤖 Introdução sólida sobre como os serviços de Inteligência Artificial e 
+Machine Learning estão integrados à infraestrutura em nuvem.
+  🔗 Link de acesso: 
+(https://mylearn.oracle.com/ou/learning-path/become-an-oci-ai-foundations-associate-oci-exam-subscription/131280)
+
+---
+
+### 🔥 Por que aproveitar essa chance?
+
+* **Diferencial no mercado:** Essas certificações não apenas atestam o domínio de tecnologias de ponta, 
+mas também demonstram proatividade aos futuros recrutadores. 💼
+
+Fiquem à vontade para tirar dúvidas durante as aulas sobre como essas tecnologias se aplicam aos 
+conceitos que estamos estudando.
+
+**Bons estudos!** 📚🔥
